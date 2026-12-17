@@ -30,12 +30,7 @@
     <td width="50%"><img src="promo/zh/6-review.webp" alt="买家秀"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="promo/zh/7-moon.webp" alt="月球"></td>
-    <td width="50%"><img src="promo/zh/8-tree.webp" alt="查看圣诞树"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="promo/zh/9-top.webp" alt="树顶特写"></td>
-    <td width="50%"><img src="promo/zh/10-quality.webp" alt="低、中、高三档画质"></td>
+    <td colspan="2"><img src="promo/zh/7-quality.webp" alt="低、中、高三档画质"></td>
   </tr>
 </table>
 
