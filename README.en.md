@@ -12,13 +12,19 @@ Christmas is coming! We've sent everyone a Christmas tree, so keep an eye out fo
 
 🎮 Inspired by Tower Bloxx and Stack.
 
-[![Trailer](promo/preview.webp)](https://autumnsonsweet.github.io/DeluxeChristmasTree2026/promo/video.mp4)
+<a href="https://autumnsonsweet.github.io/DeluxeChristmasTree2026/promo/video.mp4"><img src="promo/preview.webp" width="100%" alt="Trailer"></a>
 
 ▶️ [Full trailer](https://autumnsonsweet.github.io/DeluxeChristmasTree2026/promo/video.mp4)
 
-<img src="promo/en/1-box.webp" width="49%" alt="The parcel and its waybill">
-<img src="promo/en/2-town.webp" width="49%" alt="Over the town">
-<img src="promo/en/3-review.webp" width="49%" alt="The customer review">
-<img src="promo/en/4-quality.webp" width="49%" alt="Low, medium and high quality">
+<table>
+  <tr>
+    <td width="50%"><img src="promo/en/1-box.webp" alt="The parcel and its waybill"></td>
+    <td width="50%"><img src="promo/en/2-town.webp" alt="Over the town"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="promo/en/3-review.webp" alt="The customer review"></td>
+    <td width="50%"><img src="promo/en/4-quality.webp" alt="Low, medium and high quality"></td>
+  </tr>
+</table>
 
 [简体中文](README.md)

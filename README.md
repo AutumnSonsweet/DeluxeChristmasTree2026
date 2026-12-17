@@ -12,19 +12,31 @@
 
 🎮玩法灵感来自「都市摩天楼」和「Stack」。
 
-[![宣传视频](promo/preview.webp)](https://autumnsonsweet.github.io/DeluxeChristmasTree2026/promo/video.mp4)
+<a href="https://autumnsonsweet.github.io/DeluxeChristmasTree2026/promo/video.mp4"><img src="promo/preview.webp" width="100%" alt="宣传视频"></a>
 
 ▶️ [完整视频](https://autumnsonsweet.github.io/DeluxeChristmasTree2026/promo/video.mp4)
 
-<img src="promo/zh/1-box.webp" width="49%" alt="快递箱和面单">
-<img src="promo/zh/2-room.webp" width="49%" alt="客厅">
-<img src="promo/zh/3-town.webp" width="49%" alt="小镇上空">
-<img src="promo/zh/4-clouds.webp" width="49%" alt="云层">
-<img src="promo/zh/5-aurora.webp" width="49%" alt="极光">
-<img src="promo/zh/6-review.webp" width="49%" alt="买家秀">
-<img src="promo/zh/7-moon.webp" width="49%" alt="月球">
-<img src="promo/zh/8-tree.webp" width="49%" alt="查看圣诞树">
-<img src="promo/zh/9-top.webp" width="49%" alt="树顶特写">
-<img src="promo/zh/10-quality.webp" width="49%" alt="低、中、高三档画质">
+<table>
+  <tr>
+    <td width="50%"><img src="promo/zh/1-box.webp" alt="快递箱和面单"></td>
+    <td width="50%"><img src="promo/zh/2-room.webp" alt="客厅"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="promo/zh/3-town.webp" alt="小镇上空"></td>
+    <td width="50%"><img src="promo/zh/4-clouds.webp" alt="云层"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="promo/zh/5-aurora.webp" alt="极光"></td>
+    <td width="50%"><img src="promo/zh/6-review.webp" alt="买家秀"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="promo/zh/7-moon.webp" alt="月球"></td>
+    <td width="50%"><img src="promo/zh/8-tree.webp" alt="查看圣诞树"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="promo/zh/9-top.webp" alt="树顶特写"></td>
+    <td width="50%"><img src="promo/zh/10-quality.webp" alt="低、中、高三档画质"></td>
+  </tr>
+</table>
 
 [English](README.en.md)
